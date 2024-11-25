@@ -6,4 +6,4 @@ The purpose of this wiki is to provide users with guidance on paraCell's unique 
 
 Further information on the use of cellxgene_VIP can be found on the tutorial system linked [here.](https://interactivereport.github.io/cellxgene_VIP/tutorial/docs/)
 
-![paraCell_Figure1](https://github.com/EdwardAgboraw/paraCell_Wiki_Figures/blob/main/Wiki%20Figures/Figure1.png?raw=true)
+![paraCell_Figure1](https://github.com/EdwardAgboraw/paraCell_Wiki_Figures/blob/main/paraCell_graphical_abstract.png)
